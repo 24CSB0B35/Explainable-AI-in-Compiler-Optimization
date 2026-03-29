@@ -1,0 +1,14 @@
+inst_count,block_count,cyclomatic_complexity,calls_external,ret_count,indirect_br_count,is_entry_function,linkage_internal,loop_depth,is_recursive,label,function_name,source_file
+0.011968085106382979,0.4,0.0,0,0.0,0.0,0,0,0.5,0,1,sum_loop,tests/sum.c
+0.0,0.0,0.0,1,0.0,0.0,1,0,0.0,0,0,main,tests/sum.c
+0.013297872340425532,0.4,0.0,1,0.0,0.0,1,0,0.5,0,0,main,tests/small.c
+0.0026595744680851063,0.0,0.0,0,0.0,0.0,0,0,0.0,0,1,helper,tests/small.c
+0.0013297872340425532,0.0,0.0,0,0.0,0.0,0,0,0.0,0,1,square,tests/math.c
+0.0026595744680851063,0.0,0.0,0,0.0,0.0,0,0,0.0,0,1,cube,tests/math.c
+0.0026595744680851063,0.0,0.0,1,0.0,0.0,0,0,0.0,0,1,compute,tests/math.c
+1.0,0.0,0.0,0,0.0,0.0,0,0,0.0,0,0,big_func,tests/large.c
+0.04521276595744681,1.0,0.0,0,0.0,0.0,0,0,1.0,0,1,bubble_sort,tests/sort.c
+0.0019946808510638296,0.0,0.0,1,0.0,0.0,1,0,0.0,0,0,main,tests/sort.c
+0.007313829787234043,0.3,0.0,1,0.0,0.0,0,0,0.0,1,0,func_a,tests/recursion.c
+0.007313829787234043,0.3,0.0,1,0.0,0.0,0,0,0.0,1,1,func_b,tests/recursion.c
+0.008643617021276596,0.3,0.0,0,0.0,0.0,0,0,0.5,0,1,strlen_simple,tests/string.c
